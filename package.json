@@ -1,0 +1,31 @@
+{
+  "name": "smartlink-nexus-ai",
+  "version": "1.0.0",
+  "description": "SMARTLINK NEXUS AI - Advanced Smart Link Management & Analytics SaaS Platform",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^18.3.0",
+    "react-dom": "^18.3.0",
+    "react-router-dom": "^6.28.0",
+    "firebase": "^10.13.0",
+    "framer-motion": "^11.5.0",
+    "lucide-react": "^0.453.0",
+    "recharts": "^2.12.7",
+    "date-fns": "^3.6.0",
+    "clsx": "^2.1.1",
+    "tailwind-merge": "^2.5.4",
+    "axios": "^1.7.7"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.3",
+    "autoprefixer": "^10.4.18",
+    "postcss": "^8.4.41",
+    "tailwindcss": "^3.4.14",
+    "vite": "^5.4.9"
+  }
+}
